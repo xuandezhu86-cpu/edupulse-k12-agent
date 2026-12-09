@@ -1,0 +1,12 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.env
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/chroma/
